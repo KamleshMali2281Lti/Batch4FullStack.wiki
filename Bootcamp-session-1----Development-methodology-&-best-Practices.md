@@ -1,14 +1,16 @@
 # Welcome to Fullstack batch 4 - Bootcamp session 1 on Development methodology & best Practices
 
+1. [Technical Spec – Solution Development Environment](#TechSpec)
+> 1.1. [Front End layer](#FrontEndLayer)
 
 
 ***
 
-# Technical Spec – Solution Development Environment
+# 1. Technical Spec – Solution Development Environment <a name="TechSpec"></a>
 
 _The technologies included in Full Stack are not limited to following but may consist of:_
 
-### _Front End Layer_
+### _1.1. Front End Layer_ <a name="FrontEndLayer"></a>
 
 | _Framework(s)/SDK/Libraries_ | _Version_ |
 | --- | --- |

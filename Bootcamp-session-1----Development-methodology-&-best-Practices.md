@@ -1,13 +1,14 @@
 # Welcome to Fullstack batch 4 - Bootcamp session 1 on Development methodology & best Practices
 
 
+
 ***
 
 # Technical Spec – Solution Development Environment
 
 _The technologies included in Full Stack are not limited to following but may consist of:_
 
-## _Front End Layer_
+### _Front End Layer_
 
 | _Framework(s)/SDK/Libraries_ | _Version_ |
 | --- | --- |
@@ -194,8 +195,11 @@ Refer these links for more details around coding standards
 - [http://www.sourceformat.com/pdf/sql-coding-standard-sqlserver.pdf](http://www.sourceformat.com/pdf/sql-coding-standard-sqlserver.pdf)
 - [https://www.c-sharpcorner.com/UploadFile/a8024d/best-practices-coding-standards-folder-structure-for-asp/](https://www.c-sharpcorner.com/UploadFile/a8024d/best-practices-coding-standards-folder-structure-for-asp/)
 - [https://www.dotnetcurry.com/software-gardening/1333/coding-guidelines-important-for-developers](https://www.dotnetcurry.com/software-gardening/1333/coding-guidelines-important-for-developers)
--
+
+***
 
 ## Designing for Testability
 
 Emphasis should be given to Test Driven Development (TDD) and wherever needed, Integration test cases should also be written.
+
+***

@@ -2,6 +2,8 @@
 
 ## Bootcamp session 1 on Development methodology & best Practices
 
+Please fill the form available at https://forms.office.com/Pages/ResponsePage.aspx?id=wZ-qArwYmEegIOAchU3UNCugjdbWa5dGuaqYkarl8XxUMzBSVEQ3S1VSMU4xUUk2UEZKVk1LVEtNVi4u
+
 ### Session outline
 
 1. [Technical Spec – Solution Development Environment](#TechSpec)

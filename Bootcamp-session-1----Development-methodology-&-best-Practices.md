@@ -1,4 +1,8 @@
-# Welcome to Fullstack batch 4 - Bootcamp session 1 on Development methodology & best Practices
+# Welcome to Fullstack batch 4 
+
+## Bootcamp session 1 on Development methodology & best Practices
+
+### Session outline
 
 1. [Technical Spec – Solution Development Environment](#TechSpec)
 > 1.1. [Front End layer](#FrontEndLayer)
@@ -37,7 +41,7 @@
 
 _The technologies included in Full Stack are not limited to following but may consist of:_
 
-### _1.1. Front End Layer_ <a name="FrontEndLayer"></a>
+## 1.1. Front End Layer <a name="FrontEndLayer"></a>
 
 | _Framework(s)/SDK/Libraries_ | _Version_ |
 | --- | --- |
@@ -57,17 +61,17 @@ _The technologies included in Full Stack are not limited to following but may co
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _Version_ |
 | --- | --- | --- |
 | _Java Stack_ | _Spring Boot_ | _2 or above_ |
-| _Spring MVC_ | _4.3.x_ |
-| _JDK_ | _1.8.0\_211_ |
-| _Maven_ | _3.6.3 or above_ |
+| _Spring MVC_ | |_4.3.x_ |
+| _JDK_ | |_1.8.0\_211_ |
+| _Maven_ | |_3.6.3 or above_ |
 
 ### _1.2.2. Database &amp; Integration Layer_<a name="JavaDB"></a>
 
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _ **Version** _ |
 | --- | --- | --- |
 | _Java Stack_ | _Hibernate_ | _Hibernate 4.1.9 Final and 3.3.2.GA or above_ |
-| _Jersey JAX-RS / Spring Restful_ | _2.x_ |
-| _MySQL_ | _8 CE (Community Edition)_ |
+| _Jersey JAX-RS / Spring Restful_ || _2.x_ |
+| _MySQL_ | |_8 CE (Community Edition)_ |
 | _MongoDB_ | _MongoDB_ | _3.4_ |
 
 ### _1.2.3. Ancillary Layer_<a name="JavaAnc"></a>
@@ -115,14 +119,14 @@ _The technologies included in Full Stack are not limited to following but may co
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _Version_ |
 | --- | --- | --- |
 | _NET Stack_ | _ASP.NET Core_ | _2.0 or above_ |
-| _.NET Core_ | _3.0_ |
+| _.NET Core_ || _3.0_ |
 
 ### _1.3.2. Database &amp; Integration Layer_<a name="NETDB"></a>
 
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _ **Version** _ |
 | --- | --- | --- |
 | _NET Stack_ | _Entity Framework_ | _EF 6.X_ |
-| _MS-SQL Server_ | _2020_ |
+| _MS-SQL Server_ | |_2020_ |
 | _MongoDB_ | _MongoDB_ | _3.4_ |
 
 ### _1.3.3. Ancillary Layer_<a name="NETAnc"></a>

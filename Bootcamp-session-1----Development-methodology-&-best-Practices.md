@@ -32,8 +32,8 @@ Please fill the form available at https://forms.office.com/Pages/ResponsePage.as
 
 4. [Coding Standards and Guidelines](#CodingStandard)
 
-> | 4.1. [Java](CodingStandardAngular)| 4.2. [Java](CodingStandardJava) | 4.3. [.NET](#CodingStandardNet) |
->| --- | --- |
+>| 4.1. [Java](CodingStandardAngular) | 4.2. [Java](CodingStandardJava) | 4.3. [.NET](#CodingStandardNet) |
+>| --- | --- |--- |
 
 5. [Designing for Testability](#TDD)
 
@@ -189,7 +189,7 @@ Workspace for following technologies and framework creation is supported.
 Refer [Stackblitz platform](https://developer.stackblitz.com/docs/platform/)
 
 
-### 3.2. [GitPod](https://gitpod.io/)<a name="CloudDevEnvGitPod"></a>
+### 3.2. [GitPod](https://gitpod.io/)<a name="CloudDevEnvGitPod"></a> 
 
 Gitpod is an open source platform for automated and ready-to-code development environments that blends into your existing workflow.
 

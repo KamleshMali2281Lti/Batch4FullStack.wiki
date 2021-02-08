@@ -32,7 +32,7 @@ Please fill the form available at https://forms.office.com/Pages/ResponsePage.as
 
 4. [Coding Standards and Guidelines](#CodingStandard)
 
-> | 4.1. [Java](CodingStandardJava) | 4.2. [.NET](#CodingStandardNet) |
+> | 4.1. [Java](CodingStandardAngular)| 4.2. [Java](CodingStandardJava) | 4.3. [.NET](#CodingStandardNet) |
 >| --- | --- |
 
 5. [Designing for Testability](#TDD)
@@ -215,14 +215,17 @@ Throughout the implementation of use case, standard naming and coding guidelines
 
 Refer these links for more details around coding standards 
 
-### 4.1. Java  <a name="CodingStandardJava"></a>
+### 4.1. Angular  <a name="CodingStandardAngular"></a>
 
 - [https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub](https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub)
 - [https://itnext.io/clean-code-checklist-in-angular-%EF%B8%8F-10d4db877f74](https://itnext.io/clean-code-checklist-in-angular-%EF%B8%8F-10d4db877f74)
+
+### 4.2. Java  <a name="CodingStandardJava"></a>
+
 - [https://docs.oracle.com/cd/E12517\_01/back\_office/pdf/141/html/pos\_impg2/developmentstandards.htm](https://docs.oracle.com/cd/E12517_01/back_office/pdf/141/html/pos_impg2/developmentstandards.htm)
 - [https://www.oracle.com/technetwork/java/codeconventions-150003.pdf](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
 
-### 4.2. .NET  <a name="CodingStandardNet"></a>
+### 4.3. .NET  <a name="CodingStandardNet"></a>
 
 - [https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 - [http://www.sourceformat.com/pdf/sql-coding-standard-sqlserver.pdf](http://www.sourceformat.com/pdf/sql-coding-standard-sqlserver.pdf)

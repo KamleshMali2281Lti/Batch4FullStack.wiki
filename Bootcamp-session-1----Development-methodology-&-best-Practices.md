@@ -168,3 +168,34 @@ For full details on the list of languages supported by GitPod refer following li
 https://www.gitpod.io/docs/languages-and-frameworks/#languages--frameworks
 
 ***
+
+## Coding Standards and Guidelines
+
+Throughout the implementation of use case, standard naming and coding guidelines needs to be followed for GUI and .NET in order to
+
+- produce easily readable,
+- consistent code with proper naming conventions
+- achieve robustness,
+- maintainable code through proper exceptional handling and logging,
+- assist software portability,
+
+Refer these links for more details around coding standards 
+
+### Java 
+
+- [https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub](https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub)
+- [https://itnext.io/clean-code-checklist-in-angular-%EF%B8%8F-10d4db877f74](https://itnext.io/clean-code-checklist-in-angular-%EF%B8%8F-10d4db877f74)
+- [https://docs.oracle.com/cd/E12517\_01/back\_office/pdf/141/html/pos\_impg2/developmentstandards.htm](https://docs.oracle.com/cd/E12517_01/back_office/pdf/141/html/pos_impg2/developmentstandards.htm)
+- [https://www.oracle.com/technetwork/java/codeconventions-150003.pdf](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
+
+### .NET
+
+- [https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
+- [http://www.sourceformat.com/pdf/sql-coding-standard-sqlserver.pdf](http://www.sourceformat.com/pdf/sql-coding-standard-sqlserver.pdf)
+- [https://www.c-sharpcorner.com/UploadFile/a8024d/best-practices-coding-standards-folder-structure-for-asp/](https://www.c-sharpcorner.com/UploadFile/a8024d/best-practices-coding-standards-folder-structure-for-asp/)
+- [https://www.dotnetcurry.com/software-gardening/1333/coding-guidelines-important-for-developers](https://www.dotnetcurry.com/software-gardening/1333/coding-guidelines-important-for-developers)
+-
+
+## Designing for Testability
+
+Emphasis should be given to Test Driven Development (TDD) and wherever needed, Integration test cases should also be written.

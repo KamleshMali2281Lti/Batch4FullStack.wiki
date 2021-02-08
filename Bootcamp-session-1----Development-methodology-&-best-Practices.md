@@ -27,6 +27,7 @@
 4. [Coding Standards and Guidelines](#CodingStandard)
 
 > | 4.1. [Java](CodingStandardJava) | 4.2. [.NET](#CodingStandardNet) |
+>| --- | --- |
 
 5. [Designing for Testability](#TDD)
 

@@ -2,7 +2,29 @@
 
 1. [Technical Spec – Solution Development Environment](#TechSpec)
 > 1.1. [Front End layer](#FrontEndLayer)
+ 
+>| 1.2. [Java](#JavaMiddle) | 1.3. [.NET](#NET) |
+>| --- | --- |
+>| 1.2.1. [Middle Tier Layer](#JavaMiddleLayer) | 1.3.1. [Middle Tier Layer](#NETMiddleLayer) |
+>| 1.2.2. [Database &amp; Integration Layer](#JavaDB) | 1.3.2. [Database &amp; Integration Layer](#NETDB) |
+>|1.2.3. [Ancillary Layer](#JavaAnc)|1.3.3. [Ancillary Layer](#NETAnc)|
+>|1.2.4. [Security](#JavaSec)|1.3.4. [Security](#NETSec)|
+>|1.2.5. [Deployment &amp; Infrastructure](#JavaDeploy)|1.3.5. [Deployment &amp; Infrastructure](#NETDeploy)|
+>|1.2.6. [Editors](#JavaEditor)|1.3.6. [Editors](#NETEditor)|
 
+2. [Version control](#VersionControl)
+> 2.1. [GitHub](#VersionControlGit)
+> 2.2. [Activities](#VersionControlActivities)
+
+3. [Dev Environments Built for the Cloud](#CloudDevEnv)
+> 3.1. [StackBlitz](#CloudDevEnvStack)
+> 3.2. [GitPod](#CloudDevEnvGitPod)
+
+4. [Coding Standards and Guidelines](#CodingStandard)
+> 4.1. [Java](CodingStandardJava)
+> 4.2. [.NET](#CodingStandardNet)
+
+5. [Designing for Testability](#TDD)
 
 ***
 
@@ -24,8 +46,8 @@ _The technologies included in Full Stack are not limited to following but may co
 
 ***
 
-## Java
-### _Middle Tier Layer_ 
+## 1.2. Java <a name="JavaMiddle"></a>
+### _1.2.1. Middle Tier Layer_ <a name="JavaMiddleLayer"></a>
 
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _Version_ |
 | --- | --- | --- |
@@ -34,7 +56,7 @@ _The technologies included in Full Stack are not limited to following but may co
 | _JDK_ | _1.8.0\_211_ |
 | _Maven_ | _3.6.3 or above_ |
 
-### _Database &amp; Integration Layer_
+### _1.2.2. Database &amp; Integration Layer_<a name="JavaDB"></a>
 
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _ **Version** _ |
 | --- | --- | --- |
@@ -43,7 +65,7 @@ _The technologies included in Full Stack are not limited to following but may co
 | _MySQL_ | _8 CE (Community Edition)_ |
 | _MongoDB_ | _MongoDB_ | _3.4_ |
 
-### _Ancillary Layer_
+### _1.2.3. Ancillary Layer_<a name="JavaAnc"></a>
 
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _Version_ |
 | --- | --- | --- |
@@ -53,7 +75,7 @@ _The technologies included in Full Stack are not limited to following but may co
 | _Testing Tool/JAVA Stack_ | _Spring Test_ | _4.x.x_ |
 | _Controllers can be tested using Postman Tool_ |
 
-### _Security_
+### _1.2.4. Security_ <a name="JavaSec"></a>
 
 | _Name_ | _Version_ |
 | --- | --- |
@@ -61,7 +83,7 @@ _The technologies included in Full Stack are not limited to following but may co
 | _JWT_ |
  
 
-### _Deployment &amp; Infrastructure_
+### _1.2.5. Deployment &amp; Infrastructure_<a name="JavaDeploy"></a>
 
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _Version_ |
 | --- | --- | --- |
@@ -71,7 +93,7 @@ _The technologies included in Full Stack are not limited to following but may co
 | _Jenkins(CI/CD)_ | _-_ | _2.204.5 and above_ _2.54 is Preferred_ |
 | _Node_ | _-_ | _10.16.0_ |
 
-### _Editors_
+### _1.2.6. Editors_<a name="JavaEditor"></a>
 
 | _Name_ | _Version_ |
 | --- | --- |
@@ -82,15 +104,15 @@ _The technologies included in Full Stack are not limited to following but may co
 
 ***
 
-## .NET
-### _Middle Tier Layer_
+## 1.3. .NET <a name="NET"></a>
+### _1.3.1. Middle Tier Layer_<a name="NETMiddleLayer"></a>
 
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _Version_ |
 | --- | --- | --- |
 | _NET Stack_ | _ASP.NET Core_ | _2.0 or above_ |
 | _.NET Core_ | _3.0_ |
 
-### _Database &amp; Integration Layer_
+### _1.3.2. Database &amp; Integration Layer_<a name="NETDB"></a>
 
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _ **Version** _ |
 | --- | --- | --- |
@@ -98,7 +120,7 @@ _The technologies included in Full Stack are not limited to following but may co
 | _MS-SQL Server_ | _2020_ |
 | _MongoDB_ | _MongoDB_ | _3.4_ |
 
-### _Ancillary Layer_
+### _1.3.3. Ancillary Layer_<a name="NETAnc"></a>
 
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _Version_ |
 | --- | --- | --- |
@@ -107,7 +129,7 @@ _The technologies included in Full Stack are not limited to following but may co
 | _Testing Tool/NET Stack_ | _NUnit/XUnit_ | _3_ |
 | _Controllers can be tested using Postman Tool_ |
 
-### _Security_
+### _1.3.4. Security_<a name="NETSec"></a>
 
 | _Name_ | _Version_ |
 | --- | --- |
@@ -115,7 +137,7 @@ _The technologies included in Full Stack are not limited to following but may co
 | _JWT_ |
  
 
-### _Deployment &amp; Infrastructure_
+### _1.3.5. Deployment &amp; Infrastructure_<a name="NETDeploy"></a>
 
 | _Technology_ | _Framework(s)/SDK/Libraries_ | _Version_ |
 | --- | --- | --- |
@@ -125,7 +147,7 @@ _The technologies included in Full Stack are not limited to following but may co
 | _Jenkins(CI/CD)_ | _-_ | _2.204.5 and above_ _2.54 is Preferred_ |
 | _Node_ | _-_ | _10.16.0_ |
 
-### _Editors_
+### _1.3.6. Editors_<a name="NETEditor"></a>
 
 | _Name_ | _Version_ |
 | --- | --- |
@@ -134,21 +156,19 @@ _The technologies included in Full Stack are not limited to following but may co
 
 ***
 
-## Version control
-### [GitHub](https://github.com/)
+## 2. Version control <a name="VersionControl"></a>
+### 2.1. [GitHub](https://github.com/)<a name="VersionControlGit"></a>
 Git is a distributed version-control system for tracking changes in any set of files.
 
-Activities:
+### 2.2. Activities <a name="VersionControlActivities"></a>
 1. Register on GitHub with your LTI email id
 2. Share GitHub id with your mentor.
 
 
-
-
 ***
-## Dev Environments Built for the Cloud
+## 3. Dev Environments Built for the Cloud <a name="CloudDevEnv"></a>
 
-### [StackBlitz](https://stackblitz.com/)
+### 3.1. [StackBlitz](https://stackblitz.com/) <a name="CloudDevEnvStack"></a>
 
 StackBlitz is free cloud hosted IDE for frontend development using JavaScript and Wed development.
 Workspace for following technologies and framework creation is supported.
@@ -158,7 +178,7 @@ Workspace for following technologies and framework creation is supported.
 Refer [Stackblitz platform](https://developer.stackblitz.com/docs/platform/)
 
 
-### [GitPod](https://gitpod.io/)
+### 3.2. [GitPod](https://gitpod.io/)<a name="CloudDevEnvGitPod"></a>
 
 Gitpod is an open source platform for automated and ready-to-code development environments that blends into your existing workflow.
 
@@ -172,7 +192,7 @@ https://www.gitpod.io/docs/languages-and-frameworks/#languages--frameworks
 
 ***
 
-## Coding Standards and Guidelines
+## 4. Coding Standards and Guidelines <a name="CodingStandard"></a>
 
 Throughout the implementation of use case, standard naming and coding guidelines needs to be followed for GUI and .NET in order to
 
@@ -184,14 +204,14 @@ Throughout the implementation of use case, standard naming and coding guidelines
 
 Refer these links for more details around coding standards 
 
-### Java 
+### 4.1. Java  <a name="CodingStandardJava"></a>
 
 - [https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub](https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub)
 - [https://itnext.io/clean-code-checklist-in-angular-%EF%B8%8F-10d4db877f74](https://itnext.io/clean-code-checklist-in-angular-%EF%B8%8F-10d4db877f74)
 - [https://docs.oracle.com/cd/E12517\_01/back\_office/pdf/141/html/pos\_impg2/developmentstandards.htm](https://docs.oracle.com/cd/E12517_01/back_office/pdf/141/html/pos_impg2/developmentstandards.htm)
 - [https://www.oracle.com/technetwork/java/codeconventions-150003.pdf](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf)
 
-### .NET
+### 4.2. .NET  <a name="CodingStandardNet"></a>
 
 - [https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 - [http://www.sourceformat.com/pdf/sql-coding-standard-sqlserver.pdf](http://www.sourceformat.com/pdf/sql-coding-standard-sqlserver.pdf)
@@ -200,7 +220,7 @@ Refer these links for more details around coding standards
 
 ***
 
-## Designing for Testability
+## 5. Designing for Testability  <a name="TDD"></a>
 
 Emphasis should be given to Test Driven Development (TDD) and wherever needed, Integration test cases should also be written.
 

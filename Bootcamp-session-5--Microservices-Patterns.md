@@ -7,11 +7,15 @@
 
 
 ### Thanks for pacing up and completing 70% of training course contents. 
-### Complete 90% of training course by Monday, 15th March 2020 05:00 PM to receive invite for next bootcamp session on DevOps to be scheduled on 17th March 2020.
+### Complete 90% of training course by Monday, 15th March 2020 05:00 PM to receive invite for next bootcamp session on DevOps, to be scheduled on 17th March 2020. Expect invite for this 6th bootcamp session from me by 15th March 2020 07:00 PM.
+
 ### On completion of full training, you will receive "Certification of Completion" from LTI Soshin School
+
 ![](https://github.com/KamleshMali2281Lti/angular-ivy-dufjxy/blob/master/CertificateFullStack.png)
 
 ### Presentation used in this bootcamp is available at [MicroservicesPatterns](https://github.com/KamleshMali2281Lti/angular-ivy-dufjxy/blob/master/MicroservicesDesignPatterns.pptx)
+
+
 
 
 
